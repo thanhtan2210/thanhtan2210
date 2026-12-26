@@ -104,4 +104,4 @@ I build data pipelines and ML models end to end, and I report every result again
 ## Experience and education
 
 - **Backend Developer Intern**, MyTegami.win · May – Jul 2025 · AI generation workflow with Genkit, Gemini and Zod schemas (TypeScript)
-- **B.Sc. Computer Science**, Ho Chi Minh City University of Technology (HCMUT) · Oct 2022 – Jun 2027 (expected) · major in Data Engineering and Big Data
+- **B.Sc. Computer Science**, Ho Chi Minh City University of Technology (HCMUT) · Oct 2022 – Nov 2027 (expected) · major in Data Engineering and Big Data
