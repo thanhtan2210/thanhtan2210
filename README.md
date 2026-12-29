@@ -26,11 +26,11 @@ I build data pipelines and ML models end to end, and I measure each one against 
       <a href="https://nyc-taxi-demand-forecasting-t.streamlit.app/">Live demo</a> · <a href="https://portfolio-thanhtanphan.netlify.app/work/nyc-taxi-demand-forecasting">Case study</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/thanhtan2210/rainfall-forecast-calibration"><img src="assets/rainline.png" alt="Rainline page with today's rain in Singapore and the 7-day forecast"></a>
-      <h3><a href="https://github.com/thanhtan2210/rainfall-forecast-calibration">Rainline: Rain Forecast Calibration</a></h3>
-      Streams station rain and five weather models, then corrects the forecasts: ROC-AUC <b>0.759</b> vs 0.59–0.63 for the raw models. Updates every 15 minutes.<br><br>
+      <a href="https://github.com/thanhtan2210/rainfall-forecast-calibration"><img src="assets/rainline.png" alt="Rainline map of rain measured at stations across Vietnam"></a>
+      <h3><a href="https://github.com/thanhtan2210/rainfall-forecast-calibration">Rainline: Rain Forecasts for Vietnam</a></h3>
+      Forecasts rain 1–3 days ahead at 33 stations across Vietnam. Next-day forecasts were right <b>82%</b> of the time vs 66% for always saying "no rain". New forecast every day.<br><br>
       <code>Kafka</code> <code>Spark</code> <code>Delta Lake</code> <code>PostgreSQL</code> <code>Next.js</code><br><br>
-      <a href="https://quantumenia.taila0fc26.ts.net:10000/en/singapore">Live demo</a> · <a href="https://portfolio-thanhtanphan.netlify.app/work/rainfall-forecast-calibration">Case study</a>
+      <a href="https://quantumenia.taila0fc26.ts.net:10000/en">Live demo</a> · <a href="https://portfolio-thanhtanphan.netlify.app/work/rainfall-forecast-calibration">Case study</a>
     </td>
   </tr>
   <tr>
