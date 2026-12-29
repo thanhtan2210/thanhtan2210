@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://portfolio-thanhtanphan.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://portfolio-thanhtanphan.netlify.app/Phan_Thanh_Tan_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-2a78d6?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (PDF)"></a>
-  <a href="https://www.linkedin.com/in/t%E1%BA%A5n-thanh-8906a6261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/t%E1%BA%A5n-phan-thanh-8906a6261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:thanhtanphan011022@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
